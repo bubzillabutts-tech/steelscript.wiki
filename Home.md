@@ -1,6 +1,6 @@
 # Welcome to the SteelScript Wiki
 
-**SteelScript (`v5.2.0`)** is a simpler, Rust-inspired programming language (`.st`) that compiles directly into native C binaries with built-in 2D/3D Raylib graphics, audio, input, and a 2D rigid-body physics engine.
+**SteelScript** is a simpler, Rust-inspired programming language (`.st`) that compiles directly into native C binaries with built-in 2D/3D Raylib graphics, audio, input, and a 2D rigid-body physics engine.
 
 ## Documentation Pages
 
